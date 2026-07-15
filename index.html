@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>常安營造有限公司｜高雄營造工程・大地技師・土木技師</title>
+<meta name="description" content="常安營造有限公司，位於高雄市小港區，由大地技師與土木技師領軍，承攬建築工程、土木工程、基礎與大地工程。電話 (07)8022381。">
+<style>
+  :root{
+    --green-900:#123c2a;
+    --green-800:#1a4f37;
+    --green-700:#226446;
+    --green-500:#3d8b63;
+    --green-100:#e6f0ea;
+    --ink:#22302a;
+    --ink-soft:#5b6b62;
+    --paper:#f7f8f7;
+    --line:#dde5e0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.8;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+
+  /* ===== 導覽列 ===== */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(18,60,42,.96);
+    color:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+  }
+  .nav{
+    max-width:1080px;margin:0 auto;padding:0 20px;
+    display:flex;align-items:center;justify-content:space-between;
+    height:62px;
+  }
+  .brand{font-size:1.25rem;font-weight:700;letter-spacing:.12em}
+  .brand small{display:block;font-size:.62rem;font-weight:400;letter-spacing:.28em;opacity:.75}
+  nav.menu{display:flex;gap:26px;font-size:.95rem}
+  nav.menu a{opacity:.9;padding:6px 2px;border-bottom:2px solid transparent;transition:.2s}
+  nav.menu a:hover{opacity:1;border-bottom-color:#8fc7a8}
+  @media(max-width:640px){
+    .nav{flex-direction:column;height:auto;padding:10px 16px 12px}
+    nav.menu{gap:18px;font-size:.88rem;margin-top:4px}
+  }
+
+  /* ===== 首屏 ===== */
+  .hero{
+    background:
+      linear-gradient(rgba(18,60,42,.88),rgba(18,60,42,.94)),
+      repeating-linear-gradient(0deg,transparent,transparent 39px,rgba(255,255,255,.06) 40px),
+      repeating-linear-gradient(90deg,transparent,transparent 39px,rgba(255,255,255,.06) 40px),
+      var(--green-800);
+    color:#fff;
+    text-align:center;
+    padding:96px 20px 104px;
+  }
+  .hero h1{font-size:clamp(2rem,5.5vw,3.2rem);letter-spacing:.18em;font-weight:800}
+  .hero .en{letter-spacing:.35em;font-size:.85rem;opacity:.7;margin-top:10px;text-transform:uppercase}
+  .hero p.slogan{margin-top:26px;font-size:clamp(1rem,2.4vw,1.25rem);letter-spacing:.1em;opacity:.95}
+  .hero .badges{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .hero .badges span{
+    border:1px solid rgba(255,255,255,.55);border-radius:999px;
+    padding:7px 22px;font-size:.9rem;letter-spacing:.15em;background:rgba(255,255,255,.08);
+  }
+  .hero .cta{
+    display:inline-block;margin-top:40px;background:#fff;color:var(--green-800);
+    font-weight:700;letter-spacing:.15em;padding:13px 42px;border-radius:6px;
+    transition:.2s;box-shadow:0 4px 14px rgba(0,0,0,.25);
+  }
+  .hero .cta:hover{transform:translateY(-2px)}
+
+  /* ===== 區塊共用 ===== */
+  section{padding:72px 20px}
+  .wrap{max-width:1080px;margin:0 auto}
+  .sec-title{text-align:center;margin-bottom:46px}
+  .sec-title h2{font-size:1.7rem;letter-spacing:.25em;color:var(--green-800)}
+  .sec-title .bar{width:52px;height:4px;background:var(--green-500);margin:14px auto 0;border-radius:2px}
+  .sec-title p{color:var(--ink-soft);margin-top:12px;font-size:.95rem;letter-spacing:.08em}
+
+  /* ===== 關於我們 ===== */
+  .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
+  @media(max-width:800px){.about-grid{grid-template-columns:1fr}}
+  .about-text p{margin-bottom:16px;text-align:justify}
+  .facts{
+    background:#fff;border:1px solid var(--line);border-radius:10px;
+    padding:26px 28px;box-shadow:0 3px 12px rgba(34,48,42,.06);
+  }
+  .facts h3{color:var(--green-800);letter-spacing:.2em;font-size:1.05rem;margin-bottom:14px;
+    border-left:4px solid var(--green-500);padding-left:12px}
+  .facts dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;font-size:.95rem}
+  .facts dt{color:var(--ink-soft);white-space:nowrap;letter-spacing:.1em}
+  .facts dd{font-weight:500}
+
+  /* ===== 服務項目 ===== */
+  .services{background:#fff}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:860px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
+  .svc{
+    background:var(--paper);border:1px solid var(--line);border-radius:10px;
+    padding:26px 24px;border-top:4px solid var(--green-500);
+    transition:.2s;
+  }
+  .svc:hover{transform:translateY(-4px);box-shadow:0 10px 22px rgba(34,48,42,.10)}
+  .svc h3{color:var(--green-800);font-size:1.12rem;letter-spacing:.12em;margin-bottom:10px}
+  .svc p{font-size:.92rem;color:var(--ink-soft)}
+
+  /* ===== 工程實績（照片placeholder） ===== */
+  .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  @media(max-width:860px){.proj-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.proj-grid{grid-template-columns:1fr}}
+  .proj{
+    background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;
+    box-shadow:0 3px 12px rgba(34,48,42,.06);
+  }
+  .photo-slot{
+    aspect-ratio:4/3;
+    background:repeating-linear-gradient(45deg,#eef3f0,#eef3f0 14px,#e4ebe7 14px,#e4ebe7 28px);
+    border-bottom:1px solid var(--line);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    color:#8fa398;gap:8px;
+  }
+  .photo-slot svg{width:44px;height:44px;stroke:#a9bbb1}
+  .photo-slot span{font-size:.85rem;letter-spacing:.2em}
+  .proj-body{padding:18px 20px 22px}
+  .proj-body h3{font-size:1.05rem;color:var(--green-800);letter-spacing:.08em}
+  .proj-body p{font-size:.88rem;color:var(--ink-soft);margin-top:6px}
+  .note{
+    max-width:720px;margin:36px auto 0;text-align:center;font-size:.88rem;
+    color:var(--ink-soft);background:var(--green-100);border-radius:8px;padding:12px 18px;
+  }
+
+  /* ===== 聯絡我們 ===== */
+  .contact{background:var(--green-800);color:#fff}
+  .contact .sec-title h2{color:#fff}
+  .contact .sec-title .bar{background:#8fc7a8}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;max-width:880px;margin:0 auto}
+  @media(max-width:720px){.contact-grid{grid-template-columns:1fr}}
+  .contact-card{
+    background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+    border-radius:10px;padding:28px 30px;
+  }
+  .contact-card h3{letter-spacing:.2em;font-size:1.05rem;margin-bottom:18px;color:#cfe6d9}
+  .contact-card ul{list-style:none;display:grid;gap:14px;font-size:.98rem}
+  .contact-card li{display:flex;gap:12px;align-items:baseline}
+  .contact-card .lb{
+    flex:0 0 auto;font-size:.78rem;letter-spacing:.15em;color:#9ecbb2;
+    border:1px solid rgba(158,203,178,.5);border-radius:4px;padding:1px 8px;
+  }
+  .contact-card a:hover{text-decoration:underline}
+  .map-hint{margin-top:16px;font-size:.85rem;opacity:.75}
+
+  footer{background:var(--green-900);color:#bcd3c6;text-align:center;font-size:.82rem;
+    padding:22px 16px;letter-spacing:.1em}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <div class="brand">常安營造有限公司<small>CHANG AN CONSTRUCTION CO., LTD.</small></div>
+    <nav class="menu">
+      <a href="#about">關於我們</a>
+      <a href="#services">服務項目</a>
+      <a href="#projects">工程實績</a>
+      <a href="#contact">聯絡我們</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <h1>常安營造有限公司</h1>
+  <div class="en">Chang An Construction</div>
+  <p class="slogan">專業技師領軍・品質安全並重・工程如期如質</p>
+  <div class="badges">
+    <span>大地技師</span>
+    <span>土木技師</span>
+    <span>營造施工</span>
+  </div>
+  <a class="cta" href="#contact">聯絡我們</a>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2>關於我們</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <!-- ▼ 公司簡介文案：請老闆過目後可整段替換 ▼ -->
+        <p>常安營造有限公司立足高雄，由具備<strong>大地技師</strong>與<strong>土木技師</strong>雙重專業證照的技術團隊領軍，深耕營造工程領域。從基礎工程、結構施工到整體營建管理，我們以紮實的工程專業為每一件作品把關。</p>
+        <p>我們深信，好的工程來自於對細節的堅持。無論工程規模大小，常安營造始終秉持「安全第一、品質至上、如期完工」的原則，以專業技師的嚴謹態度執行每一道工序，成為業主最可靠的營造夥伴。</p>
+        <p>歡迎公民營機構、建設公司與個人業主洽詢，我們將以最專業的規劃與施工品質，回應您的信任。</p>
+        <!-- ▲ 公司簡介文案結束 ▲ -->
+      </div>
+      <div class="facts">
+        <h3>公司資訊</h3>
+        <dl>
+          <dt>公司名稱</dt><dd>常安營造有限公司</dd>
+          <dt>負責人</dt><dd>陳有仁（大地技師・土木技師）</dd>
+          <dt>統一編號</dt><dd>62257379</dd>
+          <dt>所在地</dt><dd>高雄市小港區</dd>
+          <dt>營業項目</dt><dd>營造工程・土木工程・大地工程</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2>服務項目</h2>
+      <div class="bar"></div>
+      <p>以下項目為初版範例，實際承攬範圍請依公司營業登記調整</p>
+    </div>
+    <div class="svc-grid">
+      <!-- ▼ 服務項目卡片：文字可自行增刪修改 ▼ -->
+      <div class="svc"><h3>建築工程</h3><p>住宅、廠房、商業空間之新建與增改建工程，從結構到裝修一貫化施工管理。</p></div>
+      <div class="svc"><h3>土木工程</h3><p>道路、排水、擋土牆等土木構造物施工，由土木技師專業把關。</p></div>
+      <div class="svc"><h3>大地／基礎工程</h3><p>基礎開挖、地質改良、基樁工程，由大地技師評估規劃，確保結構安全。</p></div>
+      <div class="svc"><h3>擋土支撐工程</h3><p>深開挖擋土支撐系統設計與施工，兼顧鄰房安全與施工效率。</p></div>
+      <div class="svc"><h3>整地與土方工程</h3><p>基地整理、土方開挖與運棄，完善的施工計畫確保工期順暢。</p></div>
+      <div class="svc"><h3>結構補強工程</h3><p>既有建物結構安全評估與補強施工，延長建物使用壽命。</p></div>
+      <!-- ▲ 服務項目卡片結束 ▲ -->
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2>工程實績</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="proj-grid">
+      <!-- ▼▼▼ 照片放置區 ▼▼▼
+           之後補照片的方式：
+           1. 把照片檔（例如 case1.jpg）放進和 index.html 同層的 images 資料夾
+           2. 把下面整個 <div class="photo-slot">...</div> 換成：
+              <img src="images/case1.jpg" alt="工程名稱">
+           3. 把工程名稱、年份、說明文字改成實際內容
+      -->
+      <div class="proj">
+        <div class="photo-slot">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="2" y="6" width="20" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+          <span>工程照片（待補）</span>
+        </div>
+        <div class="proj-body"><h3>工程名稱（待補）</h3><p>地點・年份・工程內容簡述</p></div>
+      </div>
+      <div class="proj">
+        <div class="photo-slot">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="2" y="6" width="20" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+          <span>工程照片（待補）</span>
+        </div>
+        <div class="proj-body"><h3>工程名稱（待補）</h3><p>地點・年份・工程內容簡述</p></div>
+      </div>
+      <div class="proj">
+        <div class="photo-slot">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="2" y="6" width="20" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+          <span>工程照片（待補）</span>
+        </div>
+        <div class="proj-body"><h3>工程名稱（待補）</h3><p>地點・年份・工程內容簡述</p></div>
+      </div>
+      <div class="proj">
+        <div class="photo-slot">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="2" y="6" width="20" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+          <span>工程照片（待補）</span>
+        </div>
+        <div class="proj-body"><h3>工程名稱（待補）</h3><p>地點・年份・工程內容簡述</p></div>
+      </div>
+      <div class="proj">
+        <div class="photo-slot">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="2" y="6" width="20" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+          <span>工程照片（待補）</span>
+        </div>
+        <div class="proj-body"><h3>工程名稱（待補）</h3><p>地點・年份・工程內容簡述</p></div>
+      </div>
+      <div class="proj">
+        <div class="photo-slot">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><rect x="2" y="6" width="20" height="14" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 6l1.5-2h5L16 6"/></svg>
+          <span>工程照片（待補）</span>
+        </div>
+        <div class="proj-body"><h3>工程名稱（待補）</h3><p>地點・年份・工程內容簡述</p></div>
+      </div>
+      <!-- ▲▲▲ 照片放置區結束 ▲▲▲ -->
+    </div>
+    <div class="note">📷 此區塊為照片預留位置，後續補上實際工程照片與案名即可。格數可增減。</div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="sec-title">
+    <h2>聯絡我們</h2>
+    <div class="bar"></div>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>聯絡窗口</h3>
+      <ul>
+        <li><span class="lb">負責人</span>陳有仁（大地技師・土木技師）</li>
+        <li><span class="lb">行動</span><a href="tel:0905583376">0905-583-376</a></li>
+        <li><span class="lb">電話</span><a href="tel:078022381">(07) 8022-381</a></li>
+        <li><span class="lb">傳真</span>(07) 8026-224</li>
+        <li><span class="lb">信箱</span><a href="mailto:chen89civi01@gmail.com">chen89civi01@gmail.com</a></li>
+      </ul>
+    </div>
+    <div class="contact-card">
+      <h3>公司地址</h3>
+      <ul>
+        <li><span class="lb">地址</span>高雄市小港區廠邊三路42巷21弄13號1樓</li>
+        <li><span class="lb">統編</span>62257379</li>
+      </ul>
+      <p class="map-hint">
+        <a href="https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E9%9B%84%E5%B8%82%E5%B0%8F%E6%B8%AF%E5%8D%80%E5%BB%A0%E9%82%8A%E4%B8%89%E8%B7%AF42%E5%B7%B721%E5%BC%8413%E8%99%9F" target="_blank" rel="noopener">📍 在 Google 地圖開啟 →</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="yr"></span> 常安營造有限公司 Chang An Construction Co., Ltd.｜統一編號 62257379
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+
+</body>
+</html>
